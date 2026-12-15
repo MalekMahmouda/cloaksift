@@ -14,15 +14,15 @@
 <p>CloakSift is a free, open-source, offline command-line tool. It checks local text and files for API keys, tokens, passwords, selected personal data and suspicious prompt-injection phrases before you paste them into an AI tool or commit them. It can also prepare a redacted copy without touching the original, run as a Git hook, and export JSON or SARIF reports. Node.js 20+, no runtime dependencies, MIT licence.</p>
 <img src="terminal.png" alt="CloakSift terminal workspace showing a sample scan with synthetic data">
 <h2>Quick start</h2>
-<pre>git clone https://github.com/MalekMahmouda/cloaksift.git
-cd cloaksift
-node dist/cli.js</pre>
+<pre>npm install -g https://github.com/MalekMahmouda/cloaksift/releases/download/v0.5.0/cloaksift-0.5.0.tgz
+cloaksift</pre>
+<p>One line, straight from the GitHub release. No npm account needed. Or from the repository: <code>git clone https://github.com/MalekMahmouda/cloaksift.git</code>, then <code>node dist/cli.js</code>.</p>
 <p>Try the synthetic example: <code>cloaksift scan examples/prompt.txt</code></p>
 <h2>Good to know</h2>
 <ul>
 <li>It is a review tool, not a security guarantee. Detection and redaction are heuristic and a clean scan is not proof of safety.</li>
 <li>Scans run locally. No account, telemetry or runtime network requests.</li>
-<li>Not published to npm. Install from the repository.</li>
+<li>One-line install from the GitHub release asset; no npm account needed.</li>
 </ul>
 <p><a href="https://github.com/MalekMahmouda/cloaksift">View CloakSift on GitHub</a> · <a href="https://github.com/MalekMahmouda/cloaksift/blob/main/START-HERE-AR.md">العربية</a></p>
 </body>
