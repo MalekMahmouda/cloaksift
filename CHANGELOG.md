@@ -2,6 +2,7 @@
 
 ## 0.5.0
 
+- Installable release tarball attached to GitHub release v0.5.0; the quick start installs it in one line.
 - Renamed to CloakSift for the first public GitHub release.
 - Updated commands, config, hook markers, report identity and terminal banner.
 - Reworked quick start, Arabic instructions and contributor docs.

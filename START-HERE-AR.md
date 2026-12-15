@@ -5,12 +5,13 @@
 ## أول مرة
 
 1. نزّل Node.js إصدار 20 أو أحدث لو مش موجود.
-2. نزّل الريبو أو اعمل git clone وافتح Terminal جوه فولدر cloaksift.
-3. اكتب الأمر ده مرة واحدة:
+2. ثبّت الأداة من npm بالأمر ده مرة واحدة:
 
 ```sh
-npm install -g . --offline --ignore-scripts --no-audit --no-fund
+npm install -g https://github.com/MalekMahmouda/cloaksift/releases/download/v0.5.0/cloaksift-0.5.0.tgz
 ```
+
+ولو حابب تشغّلها من الكود المصدري بدل npm: نزّل الريبو أو اعمل git clone، افتح Terminal جوه فولدر cloaksift، واكتب `npm install -g . --offline --ignore-scripts --no-audit --no-fund`.
 
 بعدها افتح الأداة بكلمة واحدة:
 
@@ -20,10 +21,10 @@ cloaksift
 
 أو `cloak-sift`. الأمر كلمة واحدة. هتفتح قائمة في التيرمنال: تفحص ملف/فولدر أو تلصق نص. في وضع لصق النص اكتب `.scan` في سطر لوحده لما تخلص. النص بيبان في سجل التيرمنال، فاستخدم ملف لو فيه أسرار حقيقية.
 
-لو Windows PowerShell منع تشغيل سكريبت npm، استخدم `npm.cmd` بدل npm، و`cloaksift.cmd` بدل cloaksift. لو الأمر مش معروف اقفل التيرمنال وافتحه تاني. لو فيه مشكلة صلاحيات بلاش تشغله كمسؤول لمجرد التثبيت، شغل نفس الأداة من غير تثبيت:
+لو Windows PowerShell منع تشغيل سكريبت npm، استخدم `npm.cmd` بدل npm، و`cloaksift.cmd` بدل cloaksift. لو الأمر مش معروف اقفل التيرمنال وافتحه تاني. لو فيه مشكلة صلاحيات بلاش تشغله كمسؤول لمجرد التثبيت، جرّبها من غير تثبيت:
 
 ```sh
-node dist/cli.js
+npx --yes https://github.com/MalekMahmouda/cloaksift/releases/download/v0.5.0/cloaksift-0.5.0.tgz
 ```
 
 ## استخدام مباشر

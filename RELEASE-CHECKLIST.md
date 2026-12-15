@@ -6,4 +6,4 @@
 - Check offline installation and both aliases from a fresh prefix.
 - Inspect the Actions matrix before claiming cross-platform support.
 - Review release notes and keep detector limits visible.
-- Do not publish to npm without an explicit maintainer decision. The package is private.
+- Versioned tarballs ship as GitHub release assets for one-line installs; npm registry publication remains a separate maintainer decision.

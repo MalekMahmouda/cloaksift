@@ -3,6 +3,9 @@
   "version": "0.5.0",
   "description": "Offline CLI for local secret and PII review, directory scans and staged Git checks.",
   "license": "MIT",
+  "author": "MalekMahmouda (https://github.com/MalekMahmouda)",
+  "bugs": "https://github.com/MalekMahmouda/cloaksift/issues",
+  "homepage": "https://malekmahmouda.github.io/cloaksift/",
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -23,7 +26,7 @@
     "LICENSE",
     "START-HERE-AR.md",
     "examples",
-    "docs"
+    "docs/terminal.png"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",

@@ -10,9 +10,11 @@
 
 </div>
 
-![CloakSift terminal workspace and sample scan](docs/terminal.png)
+![CloakSift terminal workspace and sample scan](https://raw.githubusercontent.com/MalekMahmouda/cloaksift/main/docs/terminal.png)
 
 *Real CLI output, rendered with synthetic example data. No real credentials shown.*
+
+![CloakSift demo: install, scan and redact with synthetic data](https://raw.githubusercontent.com/MalekMahmouda/cloaksift/main/docs/cloaksift-demo.gif)
 
 CloakSift checks local text for credential patterns, selected personal data and suspicious instruction phrases before you paste, share or commit it. Scan a file, review a folder, inspect staged Git changes, or prepare a redacted copy. Your input stays local: no account, API key, telemetry, model download or runtime network requests.
 
@@ -29,7 +31,22 @@ CloakSift checks local text for credential patterns, selected personal data and 
 
 ## Quick start
 
-Requires **Node.js 20+**, npm and Git. Clone this repository, then run the included compiled CLI, with no dependency installation:
+Requires **Node.js 20+** and npm. Install the current release directly from GitHub:
+
+```sh
+npm install -g https://github.com/MalekMahmouda/cloaksift/releases/download/v0.5.0/cloaksift-0.5.0.tgz
+cloaksift
+```
+
+Or try it on any file or folder without installing:
+
+```sh
+npx --yes https://github.com/MalekMahmouda/cloaksift/releases/download/v0.5.0/cloaksift-0.5.0.tgz scan ./src
+```
+
+The installed CLI has no runtime dependencies. `cloak-sift` is an alternative command name.
+
+To run from a cloned repository instead:
 
 ```sh
 git clone https://github.com/MalekMahmouda/cloaksift.git
@@ -37,16 +54,14 @@ cd cloaksift
 node dist/cli.js
 ```
 
-To install the short command from the cloned folder:
+To install the short command from the cloned folder without registry access:
 
 ```sh
 npm install -g . --offline --ignore-scripts --no-audit --no-fund
 cloaksift
 ```
 
-The installed CLI has no runtime dependencies. It is **not published to npm**: do not use `npm install -g cloaksift`. The package remains marked private to prevent accidental registry publication. `cloak-sift` is an alternative command name.
-
-Try the synthetic fixture:
+In the cloned repository, try the synthetic fixture:
 
 ```sh
 cloaksift scan examples/prompt.txt
